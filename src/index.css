@@ -265,3 +265,424 @@ button.mint:focus-visible {
     }
   }
 }
+
+/* ============================================================
+   LANDING PAGE
+   ============================================================ */
+
+body.has-landing {
+  align-items: stretch;
+  padding: 0;
+}
+
+.loading-screen {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--parchment-dim);
+}
+
+.land {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 32px 28px 0;
+}
+
+.land-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 64px;
+}
+
+.brand {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--serif);
+}
+
+.brand-mark {
+  color: var(--brass);
+  font-size: 20px;
+  font-family: var(--mono);
+}
+
+.brand-name {
+  font-style: italic;
+  font-size: 21px;
+  color: var(--parchment);
+}
+
+.brand-suffix {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--parchment-dim);
+  font-family: var(--mono);
+}
+
+.land-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 64px;
+  align-items: center;
+  padding-bottom: 80px;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rust);
+  margin-bottom: 22px;
+}
+
+.hero-copy h1 {
+  font-size: 56px;
+  line-height: 1.08;
+  margin: 0 0 22px;
+}
+.hero-copy h1 em {
+  color: var(--brass-bright);
+}
+
+.lede {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--parchment-dim);
+  max-width: 46ch;
+  margin: 0 0 34px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+.hero-actions .mint {
+  width: auto;
+  padding: 16px 28px;
+}
+
+.ghost-link {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--parchment-dim);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--line);
+  padding-bottom: 2px;
+}
+.ghost-link:hover {
+  color: var(--brass-bright);
+}
+
+.stat-row {
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.stat-row dt {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 28px;
+  color: var(--parchment);
+}
+.stat-row dd {
+  margin: 4px 0 0;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--parchment-dim);
+}
+
+.seal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.seal svg {
+  width: 100%;
+  max-width: 280px;
+  color: var(--brass);
+}
+.seal circle {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1;
+}
+.seal text {
+  fill: var(--parchment-dim);
+  font-family: var(--mono);
+  font-size: 8.5px;
+  letter-spacing: 0.05em;
+}
+.seal-glyph {
+  font-size: 30px !important;
+  fill: var(--brass) !important;
+}
+.seal-sub {
+  font-size: 9px !important;
+  letter-spacing: 0.1em !important;
+  fill: var(--brass-bright) !important;
+}
+
+.land-parcel {
+  padding-bottom: 64px;
+}
+
+.parcel-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 36px;
+  border: 1px solid var(--line);
+  background: var(--ground-2);
+  padding: 28px;
+}
+.parcel-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.parcel-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.parcel-tag {
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--rust);
+  margin-bottom: 10px;
+}
+.parcel-info h3 {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 30px;
+  color: var(--parchment);
+  margin: 0 0 14px;
+}
+.parcel-info p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--parchment-dim);
+  margin: 0 0 26px;
+  max-width: 46ch;
+}
+.parcel-price {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+.parcel-price span {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--brass-bright);
+}
+.parcel-price .mint {
+  width: auto;
+  padding: 14px 22px;
+}
+
+.land-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: #5d5644;
+  padding: 24px 0 36px;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 860px) {
+  .land-hero,
+  .parcel-grid {
+    grid-template-columns: 1fr;
+  }
+  .seal {
+    order: -1;
+  }
+  .hero-copy h1 {
+    font-size: 40px;
+  }
+  .stat-row {
+    flex-wrap: wrap;
+    gap: 28px;
+  }
+  .land-footer {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+/* ============================================================
+   AUTH MODAL
+   ============================================================ */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 9, 6, 0.78);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 50;
+}
+
+.deed-card {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  background: var(--ground-2);
+  border: 1px solid var(--line);
+  padding: 40px 36px 32px;
+}
+.deed-card::before,
+.deed-card::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--brass);
+  opacity: 0.6;
+}
+.deed-card::before {
+  top: -1px;
+  left: -1px;
+  border-right: none;
+  border-bottom: none;
+}
+.deed-card::after {
+  bottom: -1px;
+  right: -1px;
+  border-left: none;
+  border-top: none;
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  background: none;
+  border: none;
+  color: var(--parchment-dim);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+.modal-close:hover {
+  color: var(--brass-bright);
+}
+
+.deed-title {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 28px;
+  color: var(--parchment);
+  margin: 4px 0 8px;
+}
+.deed-sub {
+  font-size: 13px;
+  color: var(--parchment-dim);
+  margin: 0 0 28px;
+  line-height: 1.55;
+}
+
+.form-error {
+  font-size: 12px;
+  color: var(--rust);
+  background: rgba(156, 80, 52, 0.1);
+  border: 1px solid rgba(156, 80, 52, 0.4);
+  padding: 10px 12px;
+  margin: 0 0 18px;
+  line-height: 1.5;
+}
+.form-error code {
+  color: var(--brass-bright);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 22px 0;
+  color: #5d5644;
+  font-size: 10.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.divider span {
+  padding: 0 12px;
+}
+
+.google-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--parchment);
+  border: 1px solid var(--line);
+  color: #1c1812;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 13px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+.google-btn:hover {
+  opacity: 0.9;
+}
+.google-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.deed-toggle {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--parchment-dim);
+  margin: 24px 0 0;
+}
+.deed-toggle button {
+  background: none;
+  border: none;
+  color: var(--brass-bright);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
